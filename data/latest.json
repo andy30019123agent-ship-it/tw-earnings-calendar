@@ -1,10 +1,20 @@
 {
-  "updated": "2026-11-29T00:16:46.492470+08:00",
+  "updated": "2026-11-30T11:13:10.794274+08:00",
   "range": [
     "2026-11-30",
     "2026-12-06"
   ],
   "events": [
+    {
+      "id": "1418",
+      "name": "東華",
+      "market": "上市",
+      "industry": "紡織纖維",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 10.0,
+      "cap_is_estimate": false
+    },
     {
       "id": "1451",
       "name": "年興",
@@ -213,6 +223,16 @@
       "date": "2026-12-03",
       "type": "法說會",
       "market_cap": 118.67,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2850",
+      "name": "新產",
+      "market": "上市",
+      "industry": "金融保險業",
+      "date": "2026-12-01",
+      "type": "法說會",
+      "market_cap": 503.96,
       "cap_is_estimate": false
     },
     {
@@ -816,6 +836,16 @@
       "cap_is_estimate": false
     },
     {
+      "id": "3672",
+      "name": "康聯訊",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 3.35,
+      "cap_is_estimate": false
+    },
+    {
       "id": "4171",
       "name": "瑞基",
       "market": "上櫃",
@@ -983,6 +1013,16 @@
       "date": "2026-12-02",
       "type": "法說會",
       "market_cap": 22.1,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "7584",
+      "name": "樂意",
+      "market": "上櫃",
+      "industry": "文化創意業",
+      "date": "2026-12-01",
+      "type": "法說會",
+      "market_cap": 6.53,
       "cap_is_estimate": false
     },
     {
