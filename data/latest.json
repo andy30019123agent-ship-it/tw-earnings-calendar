@@ -1,10 +1,30 @@
 {
-  "updated": "2026-11-30T22:11:35.435311+08:00",
+  "updated": "2026-12-03T10:51:30.711808+08:00",
   "range": [
     "2026-11-30",
     "2026-12-06"
   ],
   "events": [
+    {
+      "id": "1213",
+      "name": "大飲",
+      "market": "上市",
+      "industry": "食品工業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 3.62,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1303",
+      "name": "南亞",
+      "market": "上市",
+      "industry": "塑膠工業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 20144.29,
+      "cap_is_estimate": false
+    },
     {
       "id": "1418",
       "name": "東華",
@@ -12,7 +32,17 @@
       "industry": "紡織纖維",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 10.06,
+      "market_cap": 9.86,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1441",
+      "name": "大東",
+      "market": "上市",
+      "industry": "紡織纖維",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 5.73,
       "cap_is_estimate": false
     },
     {
@@ -22,7 +52,7 @@
       "industry": "其他業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 0.0,
+      "market_cap": 31.33,
       "cap_is_estimate": false
     },
     {
@@ -42,7 +72,27 @@
       "industry": "建材營造業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 11.23,
+      "market_cap": 11.18,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1460",
+      "name": "宏遠",
+      "market": "上市",
+      "industry": "紡織纖維",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 42.44,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1463",
+      "name": "強盛新",
+      "market": "上市",
+      "industry": "紡織纖維",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 29.8,
       "cap_is_estimate": false
     },
     {
@@ -52,7 +102,7 @@
       "industry": "紡織纖維",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 583.43,
+      "market_cap": 614.27,
       "cap_is_estimate": false
     },
     {
@@ -62,7 +112,7 @@
       "industry": "電機機械",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 1423.49,
+      "market_cap": 1416.36,
       "cap_is_estimate": false
     },
     {
@@ -72,7 +122,17 @@
       "industry": "電機機械",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 1423.49,
+      "market_cap": 1416.36,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1521",
+      "name": "大億",
+      "market": "上市",
+      "industry": "汽車工業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 18.41,
       "cap_is_estimate": false
     },
     {
@@ -82,7 +142,17 @@
       "industry": "電機機械",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 1072.26,
+      "market_cap": 1081.2,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1582",
+      "name": "信錦",
+      "market": "上市",
+      "industry": "電子零組件業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 91.03,
       "cap_is_estimate": false
     },
     {
@@ -92,7 +162,27 @@
       "industry": "運動休閒",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 35.47,
+      "market_cap": 34.4,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1732",
+      "name": "毛寶",
+      "market": "上市",
+      "industry": "化學工業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 9.7,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1736",
+      "name": "喬山",
+      "market": "上市",
+      "industry": "運動休閒",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 310.98,
       "cap_is_estimate": false
     },
     {
@@ -102,7 +192,17 @@
       "industry": "生技醫療業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 28.88,
+      "market_cap": 29.29,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2028",
+      "name": "威致",
+      "market": "上市",
+      "industry": "鋼鐵工業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 42.51,
       "cap_is_estimate": false
     },
     {
@@ -112,7 +212,17 @@
       "industry": "鋼鐵工業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 132.15,
+      "market_cap": 131.67,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2107",
+      "name": "厚生",
+      "market": "上市",
+      "industry": "橡膠工業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 81.06,
       "cap_is_estimate": false
     },
     {
@@ -126,13 +236,23 @@
       "cap_is_estimate": false
     },
     {
+      "id": "2248",
+      "name": "華勝-KY",
+      "market": "上市",
+      "industry": "汽車工業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 26.8,
+      "cap_is_estimate": false
+    },
+    {
       "id": "2301",
       "name": "光寶科",
       "market": "上市",
       "industry": "電腦及週邊設備業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 4875.41,
+      "market_cap": 4852.25,
       "cap_is_estimate": false
     },
     {
@@ -142,7 +262,17 @@
       "industry": "電子零組件業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 30261.38,
+      "market_cap": 29222.36,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2312",
+      "name": "金寶",
+      "market": "上市",
+      "industry": "其他電子業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 365.9,
       "cap_is_estimate": false
     },
     {
@@ -152,7 +282,7 @@
       "industry": "其他電子業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 31915.18,
+      "market_cap": 31424.17,
       "cap_is_estimate": false
     },
     {
@@ -162,7 +292,7 @@
       "industry": "其他電子業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 31915.18,
+      "market_cap": 31424.17,
       "cap_is_estimate": false
     },
     {
@@ -172,7 +302,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 7726.57,
+      "market_cap": 7747.28,
       "cap_is_estimate": false
     },
     {
@@ -182,7 +312,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 7726.57,
+      "market_cap": 7747.28,
       "cap_is_estimate": false
     },
     {
@@ -192,7 +322,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 202.41,
+      "market_cap": 205.78,
       "cap_is_estimate": false
     },
     {
@@ -202,7 +332,17 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 591258.04,
+      "market_cap": 599037.75,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2332",
+      "name": "友訊",
+      "market": "上市",
+      "industry": "通信網路業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 109.29,
       "cap_is_estimate": false
     },
     {
@@ -212,7 +352,7 @@
       "industry": "其他業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 80.66,
+      "market_cap": 83.39,
       "cap_is_estimate": false
     },
     {
@@ -222,7 +362,17 @@
       "industry": "電子零組件業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 258.77,
+      "market_cap": 277.45,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2364",
+      "name": "倫飛",
+      "market": "上市",
+      "industry": "電腦及週邊設備業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 22.79,
       "cap_is_estimate": false
     },
     {
@@ -232,7 +382,7 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 86.85,
+      "market_cap": 88.18,
       "cap_is_estimate": false
     },
     {
@@ -242,7 +392,27 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 10718.79,
+      "market_cap": 10564.29,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2383",
+      "name": "台光電",
+      "market": "上市",
+      "industry": "電子零組件業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 14977.82,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2383",
+      "name": "台光電",
+      "market": "上市",
+      "industry": "電子零組件業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 14977.82,
       "cap_is_estimate": false
     },
     {
@@ -252,7 +422,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 52.33,
+      "market_cap": 51.55,
       "cap_is_estimate": false
     },
     {
@@ -262,7 +432,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 5357.13,
+      "market_cap": 5313.72,
       "cap_is_estimate": false
     },
     {
@@ -272,7 +442,17 @@
       "industry": "半導體業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 125.8,
+      "market_cap": 126.69,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2408",
+      "name": "南亞科",
+      "market": "上市",
+      "industry": "半導體業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 12334.49,
       "cap_is_estimate": false
     },
     {
@@ -282,7 +462,7 @@
       "industry": "光電業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 1977.34,
+      "market_cap": 1954.7,
       "cap_is_estimate": false
     },
     {
@@ -292,7 +472,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 8.91,
+      "market_cap": 8.77,
       "cap_is_estimate": false
     },
     {
@@ -302,7 +482,7 @@
       "industry": "建材營造業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 36.59,
+      "market_cap": 35.78,
       "cap_is_estimate": false
     },
     {
@@ -322,7 +502,7 @@
       "industry": "其他電子業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 31.28,
+      "market_cap": 30.99,
       "cap_is_estimate": false
     },
     {
@@ -332,7 +512,17 @@
       "industry": "電子零組件業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 410.7,
+      "market_cap": 424.02,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2498",
+      "name": "宏達電",
+      "market": "上市",
+      "industry": "通信網路業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 279.66,
       "cap_is_estimate": false
     },
     {
@@ -342,7 +532,7 @@
       "industry": "建材營造業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 70.42,
+      "market_cap": 67.81,
       "cap_is_estimate": false
     },
     {
@@ -352,7 +542,7 @@
       "industry": "建材營造業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 119.05,
+      "market_cap": 116.77,
       "cap_is_estimate": false
     },
     {
@@ -362,7 +552,17 @@
       "industry": "建材營造業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 93.26,
+      "market_cap": 93.68,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2597",
+      "name": "潤弘",
+      "market": "上市",
+      "industry": "建材營造業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 621.43,
       "cap_is_estimate": false
     },
     {
@@ -372,7 +572,7 @@
       "industry": "金融保險業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 496.06,
+      "market_cap": 489.74,
       "cap_is_estimate": false
     },
     {
@@ -382,7 +582,17 @@
       "industry": "金融保險業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 19750.38,
+      "market_cap": 19330.16,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2882",
+      "name": "國泰金",
+      "market": "上市",
+      "industry": "金融保險業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 14962.59,
       "cap_is_estimate": false
     },
     {
@@ -392,7 +602,7 @@
       "industry": "金融保險業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 15329.32,
+      "market_cap": 14962.59,
       "cap_is_estimate": false
     },
     {
@@ -402,7 +612,7 @@
       "industry": "金融保險業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 5202.79,
+      "market_cap": 5219.77,
       "cap_is_estimate": false
     },
     {
@@ -412,7 +622,7 @@
       "industry": "金融保險業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 6396.82,
+      "market_cap": 6324.03,
       "cap_is_estimate": false
     },
     {
@@ -422,7 +632,7 @@
       "industry": "金融保險業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 8653.51,
+      "market_cap": 8429.71,
       "cap_is_estimate": false
     },
     {
@@ -432,7 +642,7 @@
       "industry": "金融保險業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 13537.71,
+      "market_cap": 13085.14,
       "cap_is_estimate": false
     },
     {
@@ -442,7 +652,7 @@
       "industry": "金融保險業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 13537.71,
+      "market_cap": 13085.14,
       "cap_is_estimate": false
     },
     {
@@ -452,7 +662,7 @@
       "industry": "貿易百貨業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 28.02,
+      "market_cap": 27.92,
       "cap_is_estimate": false
     },
     {
@@ -462,7 +672,7 @@
       "industry": "貿易百貨業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 41.57,
+      "market_cap": 41.75,
       "cap_is_estimate": false
     },
     {
@@ -472,7 +682,17 @@
       "industry": "貿易百貨業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 23.89,
+      "market_cap": 23.66,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3002",
+      "name": "歐格",
+      "market": "上市",
+      "industry": "電腦及週邊設備業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 14.94,
       "cap_is_estimate": false
     },
     {
@@ -482,7 +702,27 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 209.13,
+      "market_cap": 208.3,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3017",
+      "name": "奇鋐",
+      "market": "上市",
+      "industry": "電腦及週邊設備業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 11108.97,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3017",
+      "name": "奇鋐",
+      "market": "上市",
+      "industry": "電腦及週邊設備業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 11108.97,
       "cap_is_estimate": false
     },
     {
@@ -502,7 +742,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 120.79,
+      "market_cap": 120.26,
       "cap_is_estimate": false
     },
     {
@@ -512,7 +752,7 @@
       "industry": "資訊服務業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 205.42,
+      "market_cap": 218.78,
       "cap_is_estimate": false
     },
     {
@@ -522,7 +762,27 @@
       "industry": "電子零組件業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 11281.0,
+      "market_cap": 12059.55,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3041",
+      "name": "揚智",
+      "market": "上市",
+      "industry": "半導體業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 25.24,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3049",
+      "name": "精金",
+      "market": "上市",
+      "industry": "光電業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 85.01,
       "cap_is_estimate": false
     },
     {
@@ -532,7 +792,7 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 98.63,
+      "market_cap": 100.43,
       "cap_is_estimate": false
     },
     {
@@ -542,17 +802,7 @@
       "industry": "電機機械",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 569.97,
-      "cap_is_estimate": false
-    },
-    {
-      "id": "3189",
-      "name": "景碩",
-      "market": "上市",
-      "industry": "半導體業",
-      "date": "2026-12-04",
-      "type": "法說會",
-      "market_cap": 3050.84,
+      "market_cap": 593.87,
       "cap_is_estimate": false
     },
     {
@@ -562,7 +812,7 @@
       "industry": "半導體業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 3050.84,
+      "market_cap": 3056.11,
       "cap_is_estimate": false
     },
     {
@@ -572,7 +822,17 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 3050.84,
+      "market_cap": 3056.11,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3189",
+      "name": "景碩",
+      "market": "上市",
+      "industry": "半導體業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 3056.11,
       "cap_is_estimate": false
     },
     {
@@ -582,7 +842,7 @@
       "industry": "電子零組件業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 20.4,
+      "market_cap": 20.63,
       "cap_is_estimate": false
     },
     {
@@ -592,7 +852,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 5311.29,
+      "market_cap": 5247.68,
       "cap_is_estimate": false
     },
     {
@@ -602,7 +862,17 @@
       "industry": "其他電子業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 29.92,
+      "market_cap": 36.17,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3557",
+      "name": "嘉威",
+      "market": "上市",
+      "industry": "居家生活",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 16.36,
       "cap_is_estimate": false
     },
     {
@@ -612,7 +882,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 2.77,
+      "market_cap": 2.97,
       "cap_is_estimate": false
     },
     {
@@ -622,7 +892,7 @@
       "industry": "電子零組件業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 12.9,
+      "market_cap": 13.02,
       "cap_is_estimate": false
     },
     {
@@ -632,7 +902,7 @@
       "industry": "光電業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 63.03,
+      "market_cap": 63.33,
       "cap_is_estimate": false
     },
     {
@@ -642,7 +912,7 @@
       "industry": "其他電子業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 3560.18,
+      "market_cap": 3306.58,
       "cap_is_estimate": false
     },
     {
@@ -652,7 +922,7 @@
       "industry": "其他電子業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 3560.18,
+      "market_cap": 3306.58,
       "cap_is_estimate": false
     },
     {
@@ -662,7 +932,7 @@
       "industry": "電子通路業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 1351.95,
+      "market_cap": 1367.1,
       "cap_is_estimate": false
     },
     {
@@ -672,7 +942,7 @@
       "industry": "半導體業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 25114.49,
+      "market_cap": 25159.1,
       "cap_is_estimate": false
     },
     {
@@ -692,7 +962,7 @@
       "industry": "汽車工業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 42.23,
+      "market_cap": 42.53,
       "cap_is_estimate": false
     },
     {
@@ -702,7 +972,17 @@
       "industry": "其他電子業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 20.74,
+      "market_cap": 20.78,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4764",
+      "name": "雙鍵",
+      "market": "上市",
+      "industry": "化學工業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 80.41,
       "cap_is_estimate": false
     },
     {
@@ -712,7 +992,7 @@
       "industry": "通信網路業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 136.8,
+      "market_cap": 142.91,
       "cap_is_estimate": false
     },
     {
@@ -722,7 +1002,17 @@
       "industry": "光電業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 35.95,
+      "market_cap": 34.79,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4961",
+      "name": "天鈺",
+      "market": "上市",
+      "industry": "半導體業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 213.41,
       "cap_is_estimate": false
     },
     {
@@ -732,7 +1022,7 @@
       "industry": "光電業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 40.5,
+      "market_cap": 40.57,
       "cap_is_estimate": false
     },
     {
@@ -742,7 +1032,7 @@
       "industry": "電器電纜",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 44.94,
+      "market_cap": 44.85,
       "cap_is_estimate": false
     },
     {
@@ -752,7 +1042,17 @@
       "industry": "金融保險業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 4218.17,
+      "market_cap": 4139.77,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6115",
+      "name": "鎰勝",
+      "market": "上市",
+      "industry": "電子零組件業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 76.85,
       "cap_is_estimate": false
     },
     {
@@ -762,7 +1062,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 1625.12,
+      "market_cap": 1875.98,
       "cap_is_estimate": false
     },
     {
@@ -772,7 +1072,7 @@
       "industry": "其他電子業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 58.28,
+      "market_cap": 61.6,
       "cap_is_estimate": false
     },
     {
@@ -782,7 +1082,17 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 1643.55,
+      "market_cap": 1635.96,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "industry": "通信網路業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 1008.44,
       "cap_is_estimate": false
     },
     {
@@ -792,7 +1102,7 @@
       "industry": "其他電子業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 650.43,
+      "market_cap": 641.6,
       "cap_is_estimate": false
     },
     {
@@ -802,7 +1112,7 @@
       "industry": "生技醫療業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 4655.6,
+      "market_cap": 4712.84,
       "cap_is_estimate": false
     },
     {
@@ -812,7 +1122,7 @@
       "industry": "油電燃氣業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 8582.89,
+      "market_cap": 8163.75,
       "cap_is_estimate": false
     },
     {
@@ -822,7 +1132,27 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 110.67,
+      "market_cap": 110.93,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6606",
+      "name": "建德工業",
+      "market": "上市",
+      "industry": "電機機械",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 25.81,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6641",
+      "name": "基士德-KY",
+      "market": "上市",
+      "industry": "綠能環保",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 6.06,
       "cap_is_estimate": false
     },
     {
@@ -832,7 +1162,7 @@
       "industry": "運動休閒",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 372.86,
+      "market_cap": 387.5,
       "cap_is_estimate": false
     },
     {
@@ -842,7 +1172,17 @@
       "industry": "居家生活",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 13.97,
+      "market_cap": 14.06,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6689",
+      "name": "伊雲谷",
+      "market": "上市",
+      "industry": "數位雲端",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 43.59,
       "cap_is_estimate": false
     },
     {
@@ -852,7 +1192,27 @@
       "industry": "其他電子業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 675.47,
+      "market_cap": 645.1,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6768",
+      "name": "志強-KY",
+      "market": "上市",
+      "industry": "運動休閒",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 111.65,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6937",
+      "name": "天虹",
+      "market": "上市",
+      "industry": "半導體業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 127.19,
       "cap_is_estimate": false
     },
     {
@@ -862,7 +1222,17 @@
       "industry": "數位雲端",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 125.3,
+      "market_cap": 136.48,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "7795",
+      "name": "長廣",
+      "market": "上市",
+      "industry": "電子零組件業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 243.58,
       "cap_is_estimate": false
     },
     {
@@ -882,7 +1252,7 @@
       "industry": "半導體業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 296.14,
+      "market_cap": 293.13,
       "cap_is_estimate": false
     },
     {
@@ -892,7 +1262,7 @@
       "industry": "電子通路業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 321.46,
+      "market_cap": 334.16,
       "cap_is_estimate": false
     },
     {
@@ -902,7 +1272,7 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 518.53,
+      "market_cap": 524.87,
       "cap_is_estimate": false
     },
     {
@@ -912,7 +1282,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 616.57,
+      "market_cap": 615.94,
       "cap_is_estimate": false
     },
     {
@@ -922,7 +1292,27 @@
       "industry": "數位雲端",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 553.8,
+      "market_cap": 568.37,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8463",
+      "name": "潤泰材",
+      "market": "上市",
+      "industry": "其他業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 30.9,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8466",
+      "name": "美吉吉-KY",
+      "market": "上市",
+      "industry": "其他業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 12.77,
       "cap_is_estimate": false
     },
     {
@@ -932,7 +1322,7 @@
       "industry": "其他業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 26.91,
+      "market_cap": 26.97,
       "cap_is_estimate": false
     },
     {
@@ -942,7 +1332,7 @@
       "industry": "電機機械",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 943.21,
+      "market_cap": 1139.33,
       "cap_is_estimate": false
     },
     {
@@ -952,7 +1342,17 @@
       "industry": "電機機械",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 943.21,
+      "market_cap": 1139.33,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "9944",
+      "name": "新麗",
+      "market": "上市",
+      "industry": "其他業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 17.63,
       "cap_is_estimate": false
     },
     {
@@ -962,7 +1362,7 @@
       "industry": "其他業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 730.97,
+      "market_cap": 726.7,
       "cap_is_estimate": false
     },
     {
@@ -972,7 +1372,17 @@
       "industry": "食品工業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 91.33,
+      "market_cap": 91.89,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1336",
+      "name": "台翰",
+      "market": "上櫃",
+      "industry": "電子零組件業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 10.94,
       "cap_is_estimate": false
     },
     {
@@ -982,7 +1392,7 @@
       "industry": "電機機械",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 47.07,
+      "market_cap": 46.03,
       "cap_is_estimate": false
     },
     {
@@ -992,7 +1402,7 @@
       "industry": "電子零組件業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 664.52,
+      "market_cap": 705.5,
       "cap_is_estimate": false
     },
     {
@@ -1002,7 +1412,17 @@
       "industry": "其他業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 51.21,
+      "market_cap": 53.33,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2752",
+      "name": "豆府",
+      "market": "上櫃",
+      "industry": "觀光餐旅",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 45.91,
       "cap_is_estimate": false
     },
     {
@@ -1012,7 +1432,7 @@
       "industry": "綠能環保",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 7.17,
+      "market_cap": 6.48,
       "cap_is_estimate": false
     },
     {
@@ -1022,7 +1442,7 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 2070.95,
+      "market_cap": 2391.02,
       "cap_is_estimate": false
     },
     {
@@ -1032,7 +1452,7 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 468.92,
+      "market_cap": 477.68,
       "cap_is_estimate": false
     },
     {
@@ -1042,7 +1462,7 @@
       "industry": "資訊服務業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 25.6,
+      "market_cap": 25.72,
       "cap_is_estimate": false
     },
     {
@@ -1052,7 +1472,7 @@
       "industry": "電子通路業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 7.99,
+      "market_cap": 7.94,
       "cap_is_estimate": false
     },
     {
@@ -1062,7 +1482,7 @@
       "industry": "電子零組件業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 36.96,
+      "market_cap": 38.27,
       "cap_is_estimate": false
     },
     {
@@ -1072,7 +1492,47 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 18.67,
+      "market_cap": 19.96,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3324",
+      "name": "雙鴻",
+      "market": "上櫃",
+      "industry": "其他電子業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 832.11,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3491",
+      "name": "昇達科",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 1124.96,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3512",
+      "name": "皇龍",
+      "market": "上櫃",
+      "industry": "建材營造業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 19.17,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3594",
+      "name": "磐儀",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 38.0,
       "cap_is_estimate": false
     },
     {
@@ -1082,7 +1542,7 @@
       "industry": "通信網路業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 4.9,
+      "market_cap": 4.93,
       "cap_is_estimate": false
     },
     {
@@ -1092,7 +1552,7 @@
       "industry": "通信網路業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 3.32,
+      "market_cap": 3.39,
       "cap_is_estimate": false
     },
     {
@@ -1102,7 +1562,7 @@
       "industry": "農業科技業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 7.11,
+      "market_cap": 7.17,
       "cap_is_estimate": false
     },
     {
@@ -1112,7 +1572,37 @@
       "industry": "紡織纖維",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 16.48,
+      "market_cap": 16.41,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4543",
+      "name": "萬在",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 12.79,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4550",
+      "name": "長佳",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 8.85,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4609",
+      "name": "唐鋒",
+      "market": "上櫃",
+      "industry": "居家生活",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 1.94,
       "cap_is_estimate": false
     },
     {
@@ -1122,7 +1612,17 @@
       "industry": "通信網路業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 41.51,
+      "market_cap": 42.45,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "5013",
+      "name": "強新",
+      "market": "上櫃",
+      "industry": "鋼鐵工業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 65.64,
       "cap_is_estimate": false
     },
     {
@@ -1132,7 +1632,27 @@
       "industry": "生技醫療業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 54.65,
+      "market_cap": 54.59,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "5356",
+      "name": "協益",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 23.18,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "5516",
+      "name": "雙喜",
+      "market": "上櫃",
+      "industry": "建材營造業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 6.88,
       "cap_is_estimate": false
     },
     {
@@ -1142,7 +1662,7 @@
       "industry": "居家生活",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 424.12,
+      "market_cap": 427.47,
       "cap_is_estimate": false
     },
     {
@@ -1152,7 +1672,7 @@
       "industry": "居家生活",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 736.59,
+      "market_cap": 752.56,
       "cap_is_estimate": false
     },
     {
@@ -1162,7 +1682,37 @@
       "industry": "資訊服務業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 17.38,
+      "market_cap": 21.0,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6158",
+      "name": "禾昌",
+      "market": "上櫃",
+      "industry": "電子零組件業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 8.47,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6204",
+      "name": "艾華",
+      "market": "上櫃",
+      "industry": "電子零組件業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 14.88,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6210",
+      "name": "慶生",
+      "market": "上櫃",
+      "industry": "電子零組件業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 0.0,
       "cap_is_estimate": false
     },
     {
@@ -1172,7 +1722,7 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 4232.79,
+      "market_cap": 4507.14,
       "cap_is_estimate": false
     },
     {
@@ -1182,7 +1732,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 4.58,
+      "market_cap": 4.73,
       "cap_is_estimate": false
     },
     {
@@ -1192,7 +1742,7 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 20.74,
+      "market_cap": 20.34,
       "cap_is_estimate": false
     },
     {
@@ -1202,7 +1752,17 @@
       "industry": "光電業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 44.22,
+      "market_cap": 47.73,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6245",
+      "name": "立端",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 118.17,
       "cap_is_estimate": false
     },
     {
@@ -1212,7 +1772,7 @@
       "industry": "電腦及週邊設備業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 3.11,
+      "market_cap": 3.42,
       "cap_is_estimate": false
     },
     {
@@ -1222,7 +1782,7 @@
       "industry": "半導體業",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 104.79,
+      "market_cap": 102.69,
       "cap_is_estimate": false
     },
     {
@@ -1232,7 +1792,17 @@
       "industry": "通信網路業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 37.45,
+      "market_cap": 39.1,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6419",
+      "name": "京晨科",
+      "market": "上櫃",
+      "industry": "光電業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 15.13,
       "cap_is_estimate": false
     },
     {
@@ -1242,7 +1812,7 @@
       "industry": "電機機械",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 34.15,
+      "market_cap": 35.37,
       "cap_is_estimate": false
     },
     {
@@ -1252,7 +1822,7 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 854.15,
+      "market_cap": 885.3,
       "cap_is_estimate": false
     },
     {
@@ -1262,7 +1832,47 @@
       "industry": "半導體業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 854.15,
+      "market_cap": 885.3,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6569",
+      "name": "醫揚",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 28.17,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6584",
+      "name": "南俊國際",
+      "market": "上櫃",
+      "industry": "電子零組件業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 211.93,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6588",
+      "name": "東典光電",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 27.8,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6609",
+      "name": "瀧澤科",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 33.47,
       "cap_is_estimate": false
     },
     {
@@ -1272,7 +1882,17 @@
       "industry": "生技醫療業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 31.14,
+      "market_cap": 31.37,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6712",
+      "name": "長聖",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 138.4,
       "cap_is_estimate": false
     },
     {
@@ -1282,7 +1902,17 @@
       "industry": "居家生活",
       "date": "2026-12-03",
       "type": "法說會",
-      "market_cap": 26.51,
+      "market_cap": 0.0,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6732",
+      "name": "昇佳電子",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 55.27,
       "cap_is_estimate": false
     },
     {
@@ -1292,7 +1922,27 @@
       "industry": "生技醫療業",
       "date": "2026-12-04",
       "type": "法說會",
-      "market_cap": 50.3,
+      "market_cap": 46.43,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6829",
+      "name": "千附精密",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 99.11,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6872",
+      "name": "浩宇生醫",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 11.57,
       "cap_is_estimate": false
     },
     {
@@ -1302,7 +1952,7 @@
       "industry": "其他業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 32.4,
+      "market_cap": 32.25,
       "cap_is_estimate": false
     },
     {
@@ -1312,7 +1962,7 @@
       "industry": "其他業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 23.59,
+      "market_cap": 23.5,
       "cap_is_estimate": false
     },
     {
@@ -1322,7 +1972,27 @@
       "industry": "數位雲端",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 23.5,
+      "market_cap": 28.3,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6996",
+      "name": "力領科技",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 55.86,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "7556",
+      "name": "意德士科技",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 61.21,
       "cap_is_estimate": false
     },
     {
@@ -1332,7 +2002,7 @@
       "industry": "文化創意業",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 6.62,
+      "market_cap": 8.0,
       "cap_is_estimate": false
     },
     {
@@ -1342,7 +2012,27 @@
       "industry": "半導體業",
       "date": "2026-11-30",
       "type": "法說會",
-      "market_cap": 449.4,
+      "market_cap": 455.0,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "7751",
+      "name": "竑騰",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 262.97,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "7810",
+      "name": "捷創科技",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 34.83,
       "cap_is_estimate": false
     },
     {
@@ -1352,7 +2042,7 @@
       "industry": "運動休閒",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 24.2,
+      "market_cap": 24.4,
       "cap_is_estimate": false
     },
     {
@@ -1362,7 +2052,7 @@
       "industry": "居家生活",
       "date": "2026-12-01",
       "type": "法說會",
-      "market_cap": 4.84,
+      "market_cap": 4.75,
       "cap_is_estimate": false
     },
     {
@@ -1372,7 +2062,27 @@
       "industry": "半導體業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 179.22,
+      "market_cap": 182.76,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8107",
+      "name": "大億金茂",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 7.61,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8227",
+      "name": "巨有科技",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-03",
+      "type": "法說會",
+      "market_cap": 82.64,
       "cap_is_estimate": false
     },
     {
@@ -1382,27 +2092,7 @@
       "industry": "半導體業",
       "date": "2026-12-02",
       "type": "法說會",
-      "market_cap": 3835.84,
-      "cap_is_estimate": false
-    },
-    {
-      "id": "8450",
-      "name": "霹靂",
-      "market": "上櫃",
-      "industry": "文化創意業",
-      "date": "2026-12-01",
-      "type": "法說會",
-      "market_cap": 7.06,
-      "cap_is_estimate": false
-    },
-    {
-      "id": "8937",
-      "name": "合騏*",
-      "market": "上櫃",
-      "industry": "其他業",
-      "date": "2026-12-04",
-      "type": "法說會",
-      "market_cap": 93.89,
+      "market_cap": 3913.22,
       "cap_is_estimate": false
     }
   ]
