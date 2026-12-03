@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:51:30.711808+08:00",
+  "updated": "2026-12-03T11:13:01.787599+08:00",
   "range": [
     "2026-11-30",
     "2026-12-06"
@@ -2093,6 +2093,36 @@
       "date": "2026-12-02",
       "type": "法說會",
       "market_cap": 3913.22,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8383",
+      "name": "千附",
+      "market": "上櫃",
+      "industry": "半導體業",
+      "date": "2026-12-02",
+      "type": "法說會",
+      "market_cap": 71.21,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8450",
+      "name": "霹靂",
+      "market": "上櫃",
+      "industry": "文化創意業",
+      "date": "2026-12-01",
+      "type": "法說會",
+      "market_cap": 6.95,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8937",
+      "name": "合騏*",
+      "market": "上櫃",
+      "industry": "其他業",
+      "date": "2026-12-04",
+      "type": "法說會",
+      "market_cap": 93.46,
       "cap_is_estimate": false
     }
   ]
