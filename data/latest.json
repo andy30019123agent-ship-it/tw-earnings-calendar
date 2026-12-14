@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:13:11.140249+08:00",
+  "updated": "2026-12-14T11:04:32.748084+08:00",
   "range": [
     "2026-12-14",
     "2026-12-20"
@@ -13,6 +13,16 @@
       "date": "2026-12-14",
       "type": "法說會",
       "market_cap": 303.63,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1217",
+      "name": "愛之味",
+      "market": "上市",
+      "industry": "食品工業",
+      "date": "2026-12-17",
+      "type": "法說會",
+      "market_cap": 44.51,
       "cap_is_estimate": false
     },
     {
@@ -163,6 +173,16 @@
       "date": "2026-12-14",
       "type": "法說會",
       "market_cap": 21.08,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2462",
+      "name": "良得電",
+      "market": "上市",
+      "industry": "電子零組件業",
+      "date": "2026-12-15",
+      "type": "法說會",
+      "market_cap": 24.43,
       "cap_is_estimate": false
     },
     {
@@ -573,6 +593,16 @@
       "date": "2026-12-15",
       "type": "法說會",
       "market_cap": 12.48,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4506",
+      "name": "崇友",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "date": "2026-12-15",
+      "type": "法說會",
+      "market_cap": 197.37,
       "cap_is_estimate": false
     },
     {
