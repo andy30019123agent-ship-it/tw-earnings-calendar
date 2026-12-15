@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:42:56.974749+08:00",
+  "updated": "2026-12-15T11:05:16.356105+08:00",
   "range": [
     "2026-12-14",
     "2026-12-20"
@@ -83,6 +83,16 @@
       "date": "2026-12-17",
       "type": "法說會",
       "market_cap": 33.45,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1414",
+      "name": "東和",
+      "market": "上市",
+      "industry": "紡織纖維",
+      "date": "2026-12-16",
+      "type": "法說會",
+      "market_cap": 34.06,
       "cap_is_estimate": false
     },
     {
@@ -726,16 +736,6 @@
       "cap_is_estimate": false
     },
     {
-      "id": "2724",
-      "name": "藝舍-KY",
-      "market": "上櫃",
-      "industry": "其他業",
-      "date": "2026-12-16",
-      "type": "法說會",
-      "market_cap": 6.38,
-      "cap_is_estimate": false
-    },
-    {
       "id": "2726",
       "name": "雅茗-KY",
       "market": "上櫃",
@@ -763,6 +763,16 @@
       "date": "2026-12-15",
       "type": "法說會",
       "market_cap": 1.62,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3066",
+      "name": "李洲",
+      "market": "上櫃",
+      "industry": "光電業",
+      "date": "2026-12-17",
+      "type": "法說會",
+      "market_cap": 13.42,
       "cap_is_estimate": false
     },
     {
@@ -873,6 +883,16 @@
       "date": "2026-12-15",
       "type": "法說會",
       "market_cap": 12.2,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "4127",
+      "name": "天良",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "date": "2026-12-16",
+      "type": "法說會",
+      "market_cap": 15.01,
       "cap_is_estimate": false
     },
     {
