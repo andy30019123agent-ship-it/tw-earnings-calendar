@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:30:00.597290+08:00",
+  "updated": "2026-12-16T11:04:27.036036+08:00",
   "range": [
     "2026-12-14",
     "2026-12-20"
@@ -113,6 +113,16 @@
       "date": "2026-12-16",
       "type": "法說會",
       "market_cap": 1525.7,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1531",
+      "name": "高林股",
+      "market": "上市",
+      "industry": "電機機械",
+      "date": "2026-12-18",
+      "type": "法說會",
+      "market_cap": 18.01,
       "cap_is_estimate": false
     },
     {
@@ -446,6 +456,16 @@
       "cap_is_estimate": false
     },
     {
+      "id": "3266",
+      "name": "昇陽",
+      "market": "上市",
+      "industry": "建材營造業",
+      "date": "2026-12-18",
+      "type": "法說會",
+      "market_cap": 45.27,
+      "cap_is_estimate": false
+    },
+    {
       "id": "3296",
       "name": "勝德",
       "market": "上市",
@@ -683,6 +703,16 @@
       "date": "2026-12-14",
       "type": "法說會",
       "market_cap": 48.4,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6921",
+      "name": "嘉雨思-創",
+      "market": "上市",
+      "industry": "半導體業",
+      "date": "2026-12-18",
+      "type": "法說會",
+      "market_cap": 17.57,
       "cap_is_estimate": false
     },
     {
@@ -1073,6 +1103,16 @@
       "date": "2026-12-18",
       "type": "法說會",
       "market_cap": 38.9,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "3580",
+      "name": "友威科",
+      "market": "上櫃",
+      "industry": "其他電子業",
+      "date": "2026-12-17",
+      "type": "法說會",
+      "market_cap": 26.37,
       "cap_is_estimate": false
     },
     {
