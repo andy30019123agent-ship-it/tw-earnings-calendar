@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:38:53.595319+08:00",
+  "updated": "2026-12-17T11:06:06.774667+08:00",
   "range": [
     "2026-12-14",
     "2026-12-20"
@@ -786,6 +786,16 @@
       "cap_is_estimate": false
     },
     {
+      "id": "6278",
+      "name": "台表科",
+      "market": "上市",
+      "industry": "光電業",
+      "date": "2026-12-18",
+      "type": "法說會",
+      "market_cap": 472.22,
+      "cap_is_estimate": false
+    },
+    {
       "id": "6285",
       "name": "啟碁",
       "market": "上市",
@@ -823,6 +833,16 @@
       "date": "2026-12-16",
       "type": "法說會",
       "market_cap": 66.36,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "6655",
+      "name": "科定",
+      "market": "上市",
+      "industry": "其他業",
+      "date": "2026-12-18",
+      "type": "法說會",
+      "market_cap": 110.79,
       "cap_is_estimate": false
     },
     {
@@ -1153,6 +1173,16 @@
       "date": "2026-12-17",
       "type": "法說會",
       "market_cap": 9.86,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2718",
+      "name": "全心投控",
+      "market": "上櫃",
+      "industry": "建材營造業",
+      "date": "2026-12-18",
+      "type": "法說會",
+      "market_cap": 27.24,
       "cap_is_estimate": false
     },
     {
