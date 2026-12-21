@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:23:57.030962+08:00",
+  "updated": "2026-12-21T11:04:03.916346+08:00",
   "range": [
     "2026-12-21",
     "2026-12-27"
@@ -73,6 +73,26 @@
       "date": "2026-12-21",
       "type": "法說會",
       "market_cap": 24.02,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1710",
+      "name": "東聯",
+      "market": "上市",
+      "industry": "化學工業",
+      "date": "2026-12-22",
+      "type": "法說會",
+      "market_cap": 125.33,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "1903",
+      "name": "士紙",
+      "market": "上市",
+      "industry": "造紙工業",
+      "date": "2026-12-23",
+      "type": "法說會",
+      "market_cap": 104.8,
       "cap_is_estimate": false
     },
     {
@@ -443,6 +463,16 @@
       "date": "2026-12-24",
       "type": "法說會",
       "market_cap": 25.14,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "industry": "數位雲端",
+      "date": "2026-12-23",
+      "type": "法說會",
+      "market_cap": 209.91,
       "cap_is_estimate": false
     },
     {
@@ -953,6 +983,16 @@
       "date": "2026-12-22",
       "type": "法說會",
       "market_cap": 80.29,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8423",
+      "name": "保綠-KY",
+      "market": "上櫃",
+      "industry": "綠能環保",
+      "date": "2026-12-23",
+      "type": "法說會",
+      "market_cap": 7.26,
       "cap_is_estimate": false
     },
     {
