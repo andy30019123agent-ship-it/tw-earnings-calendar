@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:18:24.024038+08:00",
+  "updated": "2026-12-28T11:04:33.647649+08:00",
   "range": [
     "2026-12-28",
     "2027-01-03"
@@ -73,6 +73,16 @@
       "date": "2026-12-29",
       "type": "法說會",
       "market_cap": 455.28,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "2423",
+      "name": "固緯",
+      "market": "上市",
+      "industry": "其他電子業",
+      "date": "2026-12-29",
+      "type": "法說會",
+      "market_cap": 87.75,
       "cap_is_estimate": false
     },
     {
@@ -366,6 +376,16 @@
       "cap_is_estimate": false
     },
     {
+      "id": "6496",
+      "name": "科懋",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "date": "2026-12-29",
+      "type": "法說會",
+      "market_cap": 8.84,
+      "cap_is_estimate": false
+    },
+    {
       "id": "6692",
       "name": "進能服",
       "market": "上櫃",
@@ -403,6 +423,16 @@
       "date": "2026-12-28",
       "type": "法說會",
       "market_cap": 0.0,
+      "cap_is_estimate": false
+    },
+    {
+      "id": "8941",
+      "name": "關中",
+      "market": "上櫃",
+      "industry": "居家生活",
+      "date": "2026-12-29",
+      "type": "法說會",
+      "market_cap": 14.69,
       "cap_is_estimate": false
     }
   ]
